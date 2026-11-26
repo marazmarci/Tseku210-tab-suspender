@@ -13,7 +13,7 @@ https://github.com/user-attachments/assets/a2910bf5-6f64-429c-a00a-19a95d994272
 ## Features
 
 - **Put individual tabs to sleep** — discard any inactive tab from the popup list
-- **Sleep Others** — one-click discard of all non-active, non-pinned, non-audible tabs (both halves of a split view count as active)
+- **Sleep Others** — one-click discard of all non-active, non-audible tabs, pinned ones included (both halves of a split view count as active)
 - **Sleep by group** — the list is organized by tab group (name and color), with a one-click Sleep button per group
 - **Select mode** — pick multiple tabs and put them to sleep in one go
 - **Wake All** — restore every sleeping tab in the current window
