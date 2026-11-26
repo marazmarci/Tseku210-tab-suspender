@@ -70,7 +70,7 @@ function getTabBadges(tab) {
 }
 
 function canSleep(tab) {
-  if (tab.visible || tab.pinned || tab.audible || tab.discarded) return false;
+  if (tab.visible || tab.audible || tab.discarded) return false;
   if (isInternalUrl(tab.url)) return false;
   return true;
 }
